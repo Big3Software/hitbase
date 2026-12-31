@@ -10,45 +10,6 @@
                      xmlns:sgui="clr-namespace:Big3.Hitbase.SoundEngineGUI;assembly=SoundEngineGUI"
                      xmlns:cdutils="clr-namespace:Big3.Hitbase.CDUtilities;assembly=CDUtilities" Icon="Hitbase.ico"
                      Name="MainWnd" Loaded="MainWnd_Loaded" TextOptions.TextFormattingMode="Display" Background="{DynamicResource MainBackground}" Closed="MainWnd_Closed">
-    <WindowChrome.WindowChrome>
-        <WindowChrome GlassFrameThickness="{x:Static shell:WindowChrome.GlassFrameCompleteThickness}"/>
-    </WindowChrome.WindowChrome>
-    <Window.Template>
-        <ControlTemplate>
-            <Grid>
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="30"/>
-                    <RowDefinition Height="1*"/>
-                </Grid.RowDefinitions>
-
-                <!-- Opacity of < 1.0 helps show the minimize, maximize and close buttons -->
-                <Border Grid.Row="0" Background="{DynamicResource {x:Static SystemColors.ActiveBorderBrush}}" Opacity="0.8">
-                    <Grid>
-                        <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="30" />
-                            <ColumnDefinition Width="1*"/>
-                        </Grid.ColumnDefinitions>
-
-
-                        <!-- Window Title - Center Aligned -->
-                        <TextBlock 
-                            Grid.Column="1"
-                            TextAlignment="Center" 
-                            VerticalAlignment="Center"
-                            Text="{Binding Title, RelativeSource={RelativeSource TemplatedParent}}" />
-
-                    </Grid>
-                </Border>
-
-                <!-- This is the Window's main content area -->
-                <!-- Top margin 44 = WindowChrome ResizeBorderThickness (4) + CaptionHeight(40) -->
-                <!-- Bottom margin 1 is somewhat arbitrary -->
-                <Border Grid.Row="1" Background="Transparent" Opacity="1">
-                    <ContentPresenter Content="{Binding Content, RelativeSource={RelativeSource TemplatedParent}}"/>
-                </Border>
-            </Grid>
-        </ControlTemplate>
-    </Window.Template>
     <RibbonWindow.Resources>
         <ResourceDictionary >
             <ResourceDictionary.MergedDictionaries>
@@ -184,6 +145,12 @@
             <Ribbon x:Name="MyRibbon" Grid.Row="0" 
  
 >
+                <!-- Das Standard-Template richtet den Titel am oberen Rand aus. Hier vertikal zentrieren. -->
+                <Ribbon.TitleTemplate>
+                    <DataTemplate>
+                        <TextBlock Text="{Binding}" VerticalAlignment="Center" Margin="0,0,0,3" TextTrimming="CharacterEllipsis" />
+                    </DataTemplate>
+                </Ribbon.TitleTemplate>
                 <Ribbon.HelpPaneContent>
                     <RibbonMenuButton SmallImageSource="Images\Help.png" >
                         <RibbonMenuItem Header="Hilfe" Command="sr:HitbaseCommands.ShowHelp" />

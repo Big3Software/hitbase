@@ -237,6 +237,16 @@ namespace Big3.Hitbase.Application
             }
         }
 
+        public override void OnApplyTemplate()
+        {
+            base.OnApplyTemplate();
+
+            // Das Fenster-Icon ebenfalls vertikal zentrieren, passend zum Titel (siehe Ribbon.TitleTemplate).
+            Image icon = GetTemplateChild("PART_Icon") as Image;
+            if (icon != null)
+                icon.Margin = new Thickness(0, 2, 0, 0);
+        }
+
         protected override void OnSourceInitialized(EventArgs e) 
         { 
             base.OnSourceInitialized(e); 
