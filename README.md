@@ -20,6 +20,14 @@ Und falls du noch CDs im Regal stehen hast: Die sind inzwischen fast wieder mode
 
 Vielen Dank an alle, die Hitbase über die Jahre die Treue gehalten haben. Das nächste Update kommt bestimmt. Wir versuchen, diesmal unter 13 Jahren zu bleiben.
 
+## Nutzt du Hitbase noch?
+
+Dann erzähl uns davon! Wir würden gerne wissen, wofür du Hitbase nutzt und was dir fehlt.
+
+- **Ideen, Fragen und Erfahrungen:** [GitHub Discussions](https://github.com/Big3Software/hitbase/discussions)
+- **Fehler melden:** [GitHub Issues](https://github.com/Big3Software/hitbase/issues)
+- **Ohne GitHub-Konto:** [Feedback per E-Mail geben](mailto:info@hitbase.de?subject=Feedback%20zu%20Hitbase&body=Hallo%20Big%203%20Software%2C%0D%0A%0D%0A1.%20Welche%20Version%20von%20Hitbase%20nutzt%20du%3F%0D%0A%0D%0A%0D%0A2.%20Wof%C3%BCr%20nutzt%20du%20Hitbase%2C%20und%20wie%20oft%3F%0D%0A%0D%0A%0D%0A3.%20Was%20fehlt%20dir%2C%20oder%20was%20k%C3%B6nnen%20wir%20besser%20machen%3F%0D%0A%0D%0A%0D%0A) (info@hitbase.de)
+
 ## Was kann Hitbase?
 
 - Verwaltung für deine CD- und MP3-Sammlung! 
