@@ -12,17 +12,41 @@
 - Erzeugen Sie HTML-Seiten aus Ihrem Katalog! 
 - Durchstöbern Sie ihren Katalog auch online (my.Hitbase! Webdienst)! 
 
-<br />
-<br />
+## Download
 
-# How to compile?
+Das aktuelle Setup gibt es unter [Releases](https://github.com/Big3Software/hitbase/releases/latest).
 
-Prereq:
-Install latest Visual Studio 2017
-(C++ / MFC / .Net 4.7.1)
+**Voraussetzungen**
 
-1. Open NativeLibs.sln and compile solution
-2. Open Hitbase.sln and compile solution
+- Windows 11 oder Windows 10 ab Version 20H2
+- [.NET Framework 4.8.1](https://dotnet.microsoft.com/download/dotnet-framework/net481) (ab Windows 11 22H2 bereits enthalten)
+
+Hitbase ist Open Source. Eine Registrierung oder Seriennummer ist nicht mehr nötig.
+
+**Tipp:** Vor einem Update den Katalog (`.hdbx`, normalerweise unter `Dokumente\Hitbase`) sichern.
+
+## Neu in Version 13.1.0
+
+- Keine Registrierung mehr nötig, die Shareware-Hinweise älterer Versionen entfallen
+- Umstellung auf .NET Framework 4.8.1 und Visual Studio 2026
+- Fenstertitel wird nicht mehr doppelt angezeigt
+- Neues Setup, das eine vorhandene Installation ersetzt und die benötigte C++-Laufzeit mitbringt
+
+## How to compile
+
+**Prerequisites**
+
+- Visual Studio 2026 with the workloads ".NET desktop development" and "Desktop development with C++"
+- Individual components: "C++ MFC for latest v145 build tools (x86 & x64)" and ".NET Framework 4.8.1 targeting pack"
+- [WiX Toolset 3.14.1](https://github.com/wixtoolset/wix3/releases/tag/wix3141rtm) (only for the setup project)
+
+**Build**
+
+Use the platform `Mixed Platforms` and the same configuration (`Debug` or `Release`) for both solutions.
+
+1. Open `Lib\NativeLibs.sln` and build the solution
+2. Open `Hitbase.sln` and build the solution
+
+The program is written to `App\Application\bin\<Configuration>`. A `Release` build also creates the installer `Setup\Setup\bin\Release\hitbase.msi`.
 
 Have fun! :smile:
-
