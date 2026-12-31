@@ -1,4 +1,4 @@
-# Hitbase 2012 - Die professionelle Software zur Verwaltung Ihrer Musiksammlung
+# Hitbase 2012 - Die professionelle Software zur Verwaltung deiner Musiksammlung
 
 ![Hitbase 2012](http://www.hitbase.de/hitbase/2012/images/Hitbase2012_large400.jpg)
 
@@ -10,11 +10,11 @@ Jetzt gibt es wieder ein kleines Update: **Hitbase 2012, Version 13.1.1**. Ja, d
 
 Was sich in der Zwischenzeit getan hat:
 
-- Hitbase ist jetzt kostenlos und Open Source. Die Seriennummer dürfen Sie also endlich vergessen, falls Ihnen das nicht längst gelungen ist.
+- Hitbase ist jetzt kostenlos und Open Source. Die Seriennummer darfst du also endlich vergessen, falls dir das nicht längst gelungen ist.
 - Hitbase läuft auf aktuellem Technikstand unter Windows 10 und 11. Von Windows XP mussten wir uns schweren Herzens verabschieden.
 - Der Fenstertitel wird nur noch einmal angezeigt. Wir hatten ihn sicherheitshalber doppelt eingebaut.
 
-Und falls Sie noch CDs im Regal stehen haben: Die sind inzwischen fast wieder modern. Ein guter Zeitpunkt, sie ordentlich zu verwalten!
+Und falls du noch CDs im Regal stehen hast: Die sind inzwischen fast wieder modern. Ein guter Zeitpunkt, sie ordentlich zu verwalten!
 
 **[Hitbase 13.1.1 herunterladen](https://github.com/Big3Software/hitbase/releases/latest)**
 
@@ -22,15 +22,15 @@ Vielen Dank an alle, die Hitbase über die Jahre die Treue gehalten haben. Das n
 
 ## Was kann Hitbase?
 
-- Verwaltung für Ihre CD- und MP3-Sammlung! 
-- Spielen Sie Audio-Dateien ab! 
-- Erstellen Sie Wiedergabelisten! 
-- Drucken Sie umfangreiche Listen! 
-- Suchen Sie nach bestimmten Liedern oder Alben! 
-- Extrahieren Sie Musikstücke direkt von der CD (Ripping)! 
-- Brennen Sie Ihre Lieblingsstücke auf CD! 
-- Erzeugen Sie HTML-Seiten aus Ihrem Katalog! 
-- Durchstöbern Sie ihren Katalog auch online (my.Hitbase! Webdienst)! 
+- Verwaltung für deine CD- und MP3-Sammlung! 
+- Spiele Audio-Dateien ab! 
+- Erstelle Wiedergabelisten! 
+- Drucke umfangreiche Listen! 
+- Suche nach bestimmten Liedern oder Alben! 
+- Extrahiere Musikstücke direkt von der CD (Ripping)! 
+- Brenne deine Lieblingsstücke auf CD! 
+- Erzeuge HTML-Seiten aus deinem Katalog! 
+- Durchstöbere deinen Katalog auch online (my.Hitbase! Webdienst)! 
 
 ## Download
 
