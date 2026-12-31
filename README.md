@@ -25,6 +25,11 @@ Hitbase ist Open Source. Eine Registrierung oder Seriennummer ist nicht mehr nö
 
 **Tipp:** Vor einem Update den Katalog (`.hdbx`, normalerweise unter `Dokumente\Hitbase`) sichern.
 
+## Neu in Version 13.1.1
+
+- Info-Dialog nennt jetzt die MIT-Lizenz
+- Programmteil für Audioformate (Rippen und Umwandeln) durch eigenen Code ersetzt
+
 ## Neu in Version 13.1.0
 
 - Keine Registrierung oder Seriennummer mehr nötig

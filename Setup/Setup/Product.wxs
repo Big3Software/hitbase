@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
-	<Product Id="*" Name="Hitbase 2012" Language="1031" Version="13.1.0"
+	<Product Id="*" Name="Hitbase 2012" Language="1031" Version="13.1.1"
            Manufacturer="Big 3 Software, Gebr. Schmitz GbR" UpgradeCode="ab6b50e7-559b-4cff-bf67-df1c71683640">
 		<Package Id="*" InstallerVersion="300" InstallScope="perMachine" Compressed="yes"  />
     <!-- Ersetzt eine vorhandene Installation. Die alte Version wird bewusst erst NACH der neuen entfernt:
