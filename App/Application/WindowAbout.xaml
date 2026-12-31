@@ -16,7 +16,7 @@
 
         <Button Content="OK" Height="23" HorizontalAlignment="Right" Margin="0,0,0,0" Name="buttonClose" VerticalAlignment="Bottom" Width="75" Click="buttonClose_Click" IsDefault="True" IsCancel="True" />
         <TextBlock Height="23" HorizontalAlignment="Left" Margin="0,0,0,120" Name="textBlock1" 
-                   Text="Copyright (c) 1993-2011 by Big 3 Software, Gebr. Schmitz GbR. Alle Rechte vorbehalten." VerticalAlignment="Bottom" />
+                   Text="Copyright (c) 1993-2026 Big 3 Software, Gebr. Schmitz GbR. Veröffentlicht unter der MIT-Lizenz." VerticalAlignment="Bottom" />
         <TextBlock Height="23" HorizontalAlignment="Left" Margin="0,0,0,100" Name="textBlock2" 
                    Text="&quot;Hitbase&quot; ist ein eingetragenes Warenzeichen der Firma Big 3 Software, Gebr. Schmitz GbR." VerticalAlignment="Bottom" />
         <TextBlock Height="23" HorizontalAlignment="Left" Margin="0,0,0,80" Name="textBlock3" 
