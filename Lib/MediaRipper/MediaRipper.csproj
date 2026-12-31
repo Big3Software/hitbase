@@ -101,7 +101,7 @@
       <SubType>Component</SubType>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="WaveNative.cs" />
+    <Compile Include="WaveFormat.cs" />
     <Compile Include="WaveWriter.cs" />
     <Compile Include="Win32Functions.cs" />
     <Compile Include="WMF\BufferTypes.cs" />

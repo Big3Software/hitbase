@@ -111,12 +111,6 @@
     <Compile Include="NumericTextBox.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="WaveNative.cs">
-      <SubType>Code</SubType>
-    </Compile>
-    <Compile Include="WaveStream.cs">
-      <SubType>Code</SubType>
-    </Compile>
     <Compile Include="WaveWriter.cs">
       <SubType>Code</SubType>
     </Compile>
