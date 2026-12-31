@@ -32,6 +32,10 @@ Hitbase ist Open Source. Eine Registrierung oder Seriennummer ist nicht mehr nö
 - Fenstertitel wird nicht mehr doppelt angezeigt
 - Neues Setup, das eine vorhandene Installation ersetzt und die benötigte C++-Laufzeit mitbringt
 
+## Verwendete Komponenten
+
+FMOD Sound System, copyright © Firelight Technologies Pty, Ltd., 1994-2011.
+
 ## How to compile
 
 **Prerequisites**
