@@ -37,7 +37,11 @@ Hitbase ist Open Source. Eine Registrierung oder Seriennummer ist nicht mehr nö
 
 Die Release-Notes stehen auch auf der [Release-Seite](https://github.com/Big3Software/hitbase/releases).
 
-## Verwendete Komponenten
+## Lizenz
+
+Der eigene Code von Hitbase steht unter der [MIT-Lizenz](LICENSE).
+
+Hitbase enthält außerdem Komponenten anderer Urheber mit eigenen Bedingungen, siehe [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Einige davon, zum Beispiel FMOD, sind nur für nicht kommerzielle Nutzung frei. Hitbase als Ganzes darf deshalb nicht ohne Weiteres kommerziell genutzt oder weitergegeben werden.
 
 FMOD Sound System, copyright © Firelight Technologies Pty, Ltd., 1994-2011.
 
