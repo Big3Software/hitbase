@@ -28,6 +28,7 @@ Hitbase ist Open Source. Eine Registrierung oder Seriennummer ist nicht mehr nö
 ## Neu in Version 13.1.1
 
 - Info-Dialog nennt jetzt die MIT-Lizenz
+- Setup installiert die Lizenztexte im Ordner "Lizenzen" mit
 - Programmteil für Audioformate (Rippen und Umwandeln) durch eigenen Code ersetzt
 
 ## Neu in Version 13.1.0

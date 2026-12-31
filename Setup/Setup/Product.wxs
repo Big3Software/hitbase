@@ -331,6 +331,16 @@
             </Component>
           </Directory>
             
+          <!-- Lizenztexte von Hitbase und den enthaltenen Fremdkomponenten -->
+          <Directory Id="LICENSES_INSTALLLOCATION" Name="Lizenzen">
+            <Component Id="LicensesComponent" Guid="E0E60921-AFDA-4BE7-AD2D-8B7B2D3783D8">
+              <File Id="LICENSE.txt" Name="LICENSE.txt" DiskId="1" Source="..\..\LICENSE" KeyPath="yes" />
+              <File Id="THIRD_PARTY_NOTICES.txt" Name="THIRD-PARTY-NOTICES.txt" DiskId="1" Source="..\..\THIRD-PARTY-NOTICES.md" />
+              <File Id="TagLib_Sharp_LGPL_2.1.txt" Name="TagLib-Sharp-LGPL-2.1.txt" DiskId="1" Source="..\..\ThirdParty\TagLib-Sharp\taglib-sharp-2.0.4.0-windows\COPYING.txt" />
+              <File Id="FMOD_LICENSE.txt" Name="FMOD-LICENSE.txt" DiskId="1" Source="..\..\ThirdParty\FMOD Programmers API\documentation\LICENSE.TXT" />
+            </Component>
+          </Directory>
+
           <Directory Id="THEMES_INSTALLLOCATION" Name="Themes">
             <Directory Id="DEFAULT_THEME_INSTALLLOCATION" Name="Default">
               <Component Id="ProductComponentDefaultThemes" Guid="DD9C2C9E-5828-45EC-9CA5-C55F665FC09E">
@@ -365,6 +375,7 @@
 			<!-- TODO: Remove the comments around this ComponentRef element and the Component above in order to add resources to this installer. -->
       <ComponentRef Id="ProductComponent" />
       <ComponentRef Id="VCRuntimeComponent" />
+      <ComponentRef Id="LicensesComponent" />
 
       <ComponentRef Id="AudioCDComponent" />
       <ComponentRef Id="MP3Component" />
