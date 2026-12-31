@@ -29,6 +29,9 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBaseEngine", "DataBaseEngine\DataBaseEngine.csproj", "{A1F74ECE-CEF8-4A0F-9DFD-75820D8F5F77}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Big3.Hitbase.CDUtilities", "CDUtilities\Big3.Hitbase.CDUtilities.csproj", "{3B274BAC-60C6-4DEF-9B1A-A658F863921C}"
+	ProjectSection(ProjectDependencies) = postProject
+		{0FCE610F-2B7B-4814-AB4F-450AC0FA67D7} = {0FCE610F-2B7B-4814-AB4F-450AC0FA67D7}
+	EndProjectSection
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SkinEngine", "SkinEngine\SkinEngine.vcxproj", "{7CEB724F-5719-495B-87D9-CFAAEC2080A3}"
 EndProject

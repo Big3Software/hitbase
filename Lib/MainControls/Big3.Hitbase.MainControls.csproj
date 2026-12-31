@@ -10,7 +10,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>Big3.Hitbase.MainControls</RootNamespace>
     <AssemblyName>MainControls</AssemblyName>
-    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
     <TargetFrameworkProfile>
     </TargetFrameworkProfile>
     <FileAlignment>512</FileAlignment>
@@ -42,7 +42,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="cdsearch">
-      <HintPath>..\..\App\Application\bin\Debug\cdsearch.dll</HintPath>
+      <HintPath>..\..\App\Application\bin\$(Configuration)\cdsearch.dll</HintPath>
     </Reference>
     <Reference Include="PixelLab.Common">
       <HintPath>D:\test\bag-of-tricks\PixelLab.Common.dll</HintPath>
