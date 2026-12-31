@@ -27,10 +27,15 @@ Hitbase ist Open Source. Eine Registrierung oder Seriennummer ist nicht mehr nö
 
 ## Neu in Version 13.1.0
 
-- Keine Registrierung mehr nötig, die Shareware-Hinweise älterer Versionen entfallen
-- Umstellung auf .NET Framework 4.8.1 und Visual Studio 2026
-- Fenstertitel wird nicht mehr doppelt angezeigt
-- Neues Setup, das eine vorhandene Installation ersetzt und die benötigte C++-Laufzeit mitbringt
+- Keine Registrierung oder Seriennummer mehr nötig
+- Umstellung auf .NET Framework 4.8.1
+- Setup ersetzt eine vorhandene Installation von Hitbase 2012 automatisch
+- Setup bringt die benötigte C++-Laufzeit mit
+- Behoben: Fenstertitel wurde doppelt angezeigt
+- Behoben: Farbverlauf im Fensterhintergrund wurde nicht angezeigt
+- Hinweis: Windows XP, Vista, 7, 8 und 8.1 werden nicht mehr unterstützt
+
+Die Release-Notes stehen auch auf der [Release-Seite](https://github.com/Big3Software/hitbase/releases).
 
 ## Verwendete Komponenten
 
