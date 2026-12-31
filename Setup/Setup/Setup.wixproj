@@ -8,6 +8,8 @@
     <SchemaVersion>2.0</SchemaVersion>
     <OutputName>hitbase</OutputName>
     <OutputType>Package</OutputType>
+    <!-- WiX v3 installiert seine Targets unter "Program Files (x86)", nicht im Visual-Studio-Ordner. -->
+    <WixTargetsPath Condition=" '$(WixTargetsPath)' == '' AND Exists('$(MSBuildProgramFiles32)\MSBuild\Microsoft\WiX\v3.x\Wix.targets') ">$(MSBuildProgramFiles32)\MSBuild\Microsoft\WiX\v3.x\Wix.targets</WixTargetsPath>
     <WixTargetsPath Condition=" '$(WixTargetsPath)' == '' AND '$(MSBuildExtensionsPath32)' != '' ">$(MSBuildExtensionsPath32)\Microsoft\WiX\v3.x\Wix.targets</WixTargetsPath>
     <WixTargetsPath Condition=" '$(WixTargetsPath)' == '' ">$(MSBuildExtensionsPath)\Microsoft\WiX\v3.x\Wix.targets</WixTargetsPath>
     <SccProjectName>SAK</SccProjectName>
@@ -24,6 +26,13 @@
     <OutputPath>bin\$(Configuration)\</OutputPath>
     <IntermediateOutputPath>obj\$(Configuration)\</IntermediateOutputPath>
     <LinkerAdditionalOptions>-cultures:de-DE</LinkerAdditionalOptions>
+  </PropertyGroup>
+  <!-- C++-Laufzeit (CRT/MFC) aus der Visual-Studio-Installation, mit der auch die nativen DLLs gebaut werden. -->
+  <PropertyGroup>
+    <VCRedistVersionFile>$(VsInstallRoot)\VC\Auxiliary\Build\Microsoft.VCRedistVersion.default.txt</VCRedistVersionFile>
+    <VCRedistVersion Condition="Exists('$(VCRedistVersionFile)')">$([System.IO.File]::ReadAllText('$(VCRedistVersionFile)').Trim())</VCRedistVersion>
+    <VCRedistDir>$(VsInstallRoot)\VC\Redist\MSVC\$(VCRedistVersion)\x86</VCRedistDir>
+    <DefineConstants>$(DefineConstants);VCRedistDir=$(VCRedistDir)</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="Product.wxs" />
