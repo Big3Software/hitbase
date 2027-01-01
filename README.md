@@ -6,7 +6,7 @@
 
 Das letzte Update von Hitbase erschien am 2. Februar 2014. Danach haben wir uns eine kleine Kaffeepause gegönnt. Sie hat dann doch fast 13 Jahre gedauert. :coffee:
 
-Jetzt gibt es wieder ein kleines Update: **Hitbase 2012, Version 13.1.1**. Ja, das Programm heißt immer noch Hitbase 2012. Wir wollten nichts überstürzen. :wink:
+Jetzt gibt es wieder ein kleines Update: **Hitbase 2012, Version 13.1.2**. Ja, das Programm heißt immer noch Hitbase 2012. Wir wollten nichts überstürzen. :wink:
 
 Was sich in der Zwischenzeit getan hat:
 
@@ -16,7 +16,7 @@ Was sich in der Zwischenzeit getan hat:
 
 Und falls du noch CDs im Regal stehen hast: Die sind inzwischen fast wieder modern. Ein guter Zeitpunkt, sie ordentlich zu verwalten!
 
-**[Hitbase 13.1.1 herunterladen](https://github.com/Big3Software/hitbase/releases/latest)**
+**[Hitbase 13.1.2 herunterladen](https://github.com/Big3Software/hitbase/releases/latest)**
 
 Vielen Dank an alle, die Hitbase über die Jahre die Treue gehalten haben. Das nächste Update kommt bestimmt. Wir versuchen, diesmal unter 13 Jahren zu bleiben.
 
@@ -52,6 +52,10 @@ Das aktuelle Setup gibt es unter [Releases](https://github.com/Big3Software/hitb
 Hitbase ist Open Source. Eine Registrierung oder Seriennummer ist nicht mehr nötig.
 
 **Tipp:** Vor einem Update den Katalog (`.hdbx`, normalerweise unter `Dokumente\Hitbase`) sichern.
+
+## Neu in Version 13.1.2
+
+- Behoben: CDs ließen sich nicht kopieren, wenn Interpret oder Albumtitel mit einem Leerzeichen oder mit "..." endete
 
 ## Neu in Version 13.1.1
 
