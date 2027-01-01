@@ -35,6 +35,12 @@ Hitbase ist Open Source. Eine Registrierung oder Seriennummer ist nicht mehr nö
 
 **Tipp:** Vor einem Update den Katalog (`.hdbx`, normalerweise unter `Dokumente\Hitbase`) sichern.
 
+## Hitbase unterstützen
+
+Hitbase ist kostenlos und bleibt es auch. Wenn dir das Programm gefällt und du uns etwas zurückgeben möchtest, freuen wir uns über eine kleine Unterstützung per PayPal. Das ist natürlich freiwillig.
+
+[![Hitbase per PayPal unterstützen](https://img.shields.io/badge/PayPal-Hitbase%20unterst%C3%BCtzen-0070BA?logo=paypal&logoColor=white&style=for-the-badge)](https://paypal.me/myWeather)
+
 ## Neu in Version 13.1.2
 
 - Behoben: CDs ließen sich nicht kopieren, wenn der Interpret oder der Albumtitel mit einem Leerzeichen oder mit "..." endete. Der Fehler kam mit Version 13.1.0 dazu.
