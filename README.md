@@ -2,7 +2,7 @@
 
 ![Hitbase 2012](http://www.hitbase.de/hitbase/2012/images/Hitbase2012_large400.jpg)
 
-## Nutzt du Hitbase noch?
+## Nutzt du Hitbase?
 
 Dann erzähl uns davon! Wir würden gerne wissen, wofür du Hitbase nutzt und was dir fehlt.
 
