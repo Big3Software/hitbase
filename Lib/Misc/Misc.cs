@@ -248,6 +248,27 @@ namespace Big3.Hitbase.Miscellaneous
             return cleanFilename;
         }
 
+        /// <summary>
+        /// Entfernt Leerzeichen und Punkte am Ende aller Ordnernamen des Pfades. Windows legt solche Ordner
+        /// ohne diese Zeichen an, der Pfad würde danach also nicht mehr passen. Der Dateiname bleibt unverändert.
+        /// </summary>
+        /// <param name="path"></param>
+        /// <returns></returns>
+        public static string TrimFolderNames(string path)
+        {
+            string[] parts = path.Split('\\');
+
+            for (int i = 0; i < parts.Length - 1; i++)
+            {
+                string trimmed = parts[i].TrimEnd(' ', '.');
+
+                // Ein Name nur aus Punkten oder Leerzeichen ist als Ordner nicht möglich.
+                parts[i] = trimmed.Length == 0 && parts[i].Length > 0 ? "_" : trimmed;
+            }
+
+            return string.Join("\\", parts);
+        }
+
 
         /// <summary>
         /// Liefert die Versionsnummer der angegebenen EXE oder DLL zurück.

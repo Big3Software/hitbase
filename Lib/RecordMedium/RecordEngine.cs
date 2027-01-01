@@ -1147,7 +1147,7 @@ namespace Big3.Hitbase.RecordMedium
             if (checkonly)
                 return missingfields;
             else
-                return form;
+                return Misc.TrimFolderNames(form);
         }
 
         internal enum WmVersion
