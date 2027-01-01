@@ -39,7 +39,7 @@ Hitbase ist Open Source. Eine Registrierung oder Seriennummer ist nicht mehr nö
 
 Hitbase ist kostenlos und bleibt es auch. Wenn dir das Programm gefällt und du uns etwas zurückgeben möchtest, freuen wir uns über eine kleine Unterstützung per PayPal. Das ist natürlich freiwillig.
 
-[![Hitbase per PayPal unterstützen](https://img.shields.io/badge/PayPal-Hitbase%20unterst%C3%BCtzen-0070BA?logo=paypal&logoColor=white&style=for-the-badge)](https://paypal.me/myWeather)
+[![Hitbase per PayPal unterstützen](https://img.shields.io/badge/PayPal-Hitbase%20unterst%C3%BCtzen-0070BA?logo=paypal&logoColor=white&style=for-the-badge)](https://paypal.me/myWheather)
 
 ## Neu in Version 13.1.2
 
